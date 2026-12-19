@@ -1,0 +1,67 @@
+# Henter kilderne én gang i døgnet, gemmer de nye data og lægger siden ud på GitHub Pages.
+# Kan også startes i hånden: fanen "Actions" -> "Opdater siden" -> "Run workflow".
+name: Opdater siden
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # hver dag kl. 05:17 UTC (06:17 / 07:17 dansk tid)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: opdater-siden
+  cancel-in-progress: false
+
+jobs:
+  opdater:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Hent kilder
+        # Kun ved den daglige kørsel og når den startes i hånden – ikke ved hver ændring i koden.
+        if: github.event_name != 'push'
+        run: python run.py
+
+      - name: Gem nye data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "tilbagekaldt-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data
+          if git diff --cached --quiet; then
+            echo "Ingen ændringer i data."
+          else
+            git commit -m "Daglig opdatering af data"
+            git push
+          fi
+
+      - name: Byg siden
+        # Kopi af site/ hvor style.css og app.js får et versionsnummer,
+        # så besøgende altid får den nyeste udgave efter en ændring.
+        run: |
+          rm -rf _site && cp -r site _site
+          v="${GITHUB_SHA::8}"
+          sed -i "s/style\.css\"/style.css?v=$v\"/; s/app\.js\"/app.js?v=$v\"/" _site/index.html
+          grep -q "app.js?v=$v" _site/index.html
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
