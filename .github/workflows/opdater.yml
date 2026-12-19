@@ -65,3 +65,20 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      - name: Tjek om en kilde har fejlet i mere end 2 døgn
+        # Siden er allerede lagt ud. Dette trin markerer kun kørslen som fejlet,
+        # så GitHub sender ejeren en e-mail om, at en kilde skal kigges på.
+        if: github.event_name != 'push'
+        run: |
+          python - <<'EOF'
+          import json, sys
+          from datetime import datetime, timedelta, timezone
+          st = json.load(open("site/data/status.json", encoding="utf-8"))
+          grænse = datetime.now(timezone.utc) - timedelta(days=2)
+          dårlige = [v["navn"] + ": " + (v.get("fejl") or "ukendt fejl") for v in st.values()
+                     if not v.get("ok") and (not v.get("sidst_ok") or datetime.fromisoformat(v["sidst_ok"]) < grænse)]
+          for d in dårlige:
+              print("::error::Kilden fejler: " + d)
+          sys.exit(1 if dårlige else 0)
+          EOF
