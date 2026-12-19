@@ -1,0 +1,38 @@
+[
+ {
+  "id": "netto-d27a9cf4bd",
+  "titel": "Sikkerhedbegrundet tilbagekaldelse af legetøjsfigurer",
+  "dato": "2026-12-19",
+  "dato_visning": "Solgt uge 51 2025 til uge 8 2026",
+  "dato_note": "Kilden oplyser ingen dato for tilbagekaldelsen. Vi så den første gang 19-12-2026.",
+  "sortering": "2026-12-19",
+  "kategori": "Legetøj og børn",
+  "aarsag": "Kemi og giftstoffer",
+  "risiko": "Vulcan Consulting har valgt at tilbagekalde produktet, da det kan indeholde spor af asbest.",
+  "raad": "Kassér produktet eller aflever det retur til butikken hvor det er købt. Vi beklager meget situationen, og hvis du har nogen spørgsmål til ovenstående, er du mere end velkommen til at kontakte: sand.enquiries@htigroup.com",
+  "virksomhed": "Vulcan Consulting",
+  "butikker": [
+   "Netto"
+  ],
+  "solgt_i": "Netto",
+  "kilder": [
+   {
+    "navn": "Netto (Salling Group)",
+    "url": "https://sallinggroup.com/tilbagekaldelser"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:38+00:00",
+  "varer": [
+   {
+    "navn": "Stretcherz Figurer",
+    "maerke": "",
+    "stregkode": "5050837662419",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": "11109789"
+   }
+  ],
+  "foerst_set": "2026-12-19T09:12:15+00:00"
+ }
+]

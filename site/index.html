@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tilbagekaldt.nu – søg i tilbagekaldte varer i Danmark</title>
+  <meta name="description" content="Uofficiel, gratis samling af tilbagekaldte varer i Danmark. Søg på varenavn, mærke, virksomhed eller stregkode.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4b5c'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#resultater">Spring til resultaterne</a>
+
+  <header class="top">
+    <div class="wrap">
+      <p class="brand">Tilbagekaldt.nu</p>
+      <p class="tagline">Tilbagekaldte varer i Danmark samlet ét sted – de seneste 12 måneder.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <aside class="notice" aria-label="Vigtigt om siden">
+      <strong>Uofficiel side.</strong> Vi samler oplysninger fra myndigheder og butikker, men vi kan mangle varer eller have fejl.
+      Tjek altid kilden, før du handler. Finder du ikke en vare her, betyder det <em>ikke</em>, at den er sikker.
+    </aside>
+
+    <form id="filtre" class="filters" role="search" aria-label="Søg og filtrér" onsubmit="return false">
+      <div class="field field-search">
+        <label for="q">Søg</label>
+        <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
+               placeholder="Varenavn, mærke, virksomhed eller stregkode" aria-describedby="q-hjaelp">
+        <p id="q-hjaelp" class="hint">Stregkoden står under stregerne på emballagen, fx 5701234567890.</p>
+      </div>
+      <div class="field">
+        <label for="kategori">Kategori</label>
+        <select id="kategori" name="kategori"><option value="">Alle kategorier</option></select>
+      </div>
+      <div class="field">
+        <label for="butik">Butik</label>
+        <select id="butik" name="butik"><option value="">Alle butikker</option></select>
+      </div>
+      <div class="field">
+        <label for="aarsag">Årsag</label>
+        <select id="aarsag" name="aarsag"><option value="">Alle årsager</option></select>
+      </div>
+      <div class="field">
+        <label for="periode">Dato (seneste …)</label>
+        <select id="periode" name="periode">
+          <option value="">12 måneder</option>
+          <option value="7">7 dage</option>
+          <option value="30">30 dage</option>
+          <option value="90">3 måneder</option>
+          <option value="180">6 måneder</option>
+        </select>
+      </div>
+      <div class="field field-reset">
+        <button type="button" id="nulstil" class="btn-secondary">Nulstil filtre</button>
+      </div>
+    </form>
+
+    <section id="resultater" aria-labelledby="antal" tabindex="-1">
+      <h1 id="antal" class="count" aria-live="polite">Henter data …</h1>
+      <ol id="liste" class="cards"></ol>
+      <p id="ingen" class="empty" hidden>
+        <strong>Ingen match i vores data.</strong><br>
+        Det betyder ikke, at varen er sikker – vi kan mangle tilbagekaldelser.
+        Tjek fx <a href="https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter">Fødevarestyrelsens liste</a>.
+      </p>
+      <button type="button" id="flere" class="btn-secondary more" hidden>Vis flere</button>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <h2>Kilder og opdatering</h2>
+      <p>Siden opdaterer sig selv én gang i døgnet. Her kan du se, hvornår hver kilde sidst blev hentet.</p>
+      <ul id="kilder" class="sources"></ul>
+      <h2>Om siden</h2>
+      <p>Tilbagekaldt.nu er et privat, ikke-kommercielt projekt og har ingen forbindelse til myndigheder eller butikker.
+        Oplysningerne er korte uddrag – den fulde og gældende tekst står altid hos kilden, som hvert kort linker til.
+        Kategori og årsag er sat automatisk ud fra nøgleord og kan være forkerte.</p>
+      <p>Siden bruger ingen cookies og ingen sporing.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "coop-037bb03d82",
+  "titel": "Tilbagekaldelse af Coop 3-stk Mørbrad af gris, Coop Grillraket med gyros hvidløg og Coop BBQ Marineret mørbrad med flødekartofler",
+  "dato": "2026-03-16",
+  "dato_visning": "16-03-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Bakterier og skimmel",
+  "risiko": "Produkterne tilbagekaldes grundet mistanke om forekomst af Salmonella. Der er risiko for smitte med Salmonella. Symptomerne på infektion med Salmonella er diarré, mavesmerter, feber, hovedpine og eventuelt kvalme og opkast. Sygdommen kan vare fra få dage til flere uger.",
+  "raad": "Produkterne bør kasseres eller leveres tilbage til butikken, hvor det er købt.",
+  "virksomhed": "Hilton Foods Danmark A/S",
+  "butikker": [
+   "Kvickly",
+   "SuperBrugsen",
+   "Brugsen",
+   "365discount"
+  ],
+  "solgt_i": "Kvickly, Brugsen, SuperBrugsen og 365discount",
+  "kilder": [
+   {
+    "navn": "Coop",
+    "url": "https://coop.dk/kontakt/pressekontakt/pressemeddelelser/tilbagekaldelse-af-coop-3-stk-moerbrad-af-gris-coop-grillraket-med-gyros-hvidloeg-og-coop-bbq-marineret-moerbrad-med-floedekartofler/"
+   }
+  ],
+  "hentet": "2026-12-19T09:11:08+00:00",
+  "varer": [
+   {
+    "navn": "Coop Mørbrad af gris (3 stk.)",
+    "maerke": "",
+    "stregkode": "5700382351992",
+    "stoerrelse": "",
+    "batch": "407590504B eller 407588001A",
+    "holdbarhed": "23.03.2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Coop Mørbrad af gris (3 stk.)",
+    "maerke": "",
+    "stregkode": "5715348166602",
+    "stoerrelse": "",
+    "batch": "407590504B eller 407588001A",
+    "holdbarhed": "23.03.2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Coop Mørbrad af gris (3 stk.)",
+    "maerke": "",
+    "stregkode": "5715348114146",
+    "stoerrelse": "",
+    "batch": "407590504B eller 407588001A",
+    "holdbarhed": "23.03.2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Coop Grillraket med gyros/hvidløg",
+    "maerke": "",
+    "stregkode": "5715348144143",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "28.03.2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Coop BBQ Marineret mørbrad med flødekartofler",
+    "maerke": "",
+    "stregkode": "5700383320386",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "18.03.2026",
+    "varenummer": ""
+   }
+  ]
+ }
+]

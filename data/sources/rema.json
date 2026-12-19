@@ -1,0 +1,369 @@
+[
+ {
+  "id": "rema-599e66f12f",
+  "titel": "Trukket tilbage hos Rema 1000: Burgerboost, 350g m.fl. (12 varer)",
+  "dato": "2026-12-16",
+  "dato_visning": "16-12-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   },
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:01+00:00",
+  "varer": [
+   {
+    "navn": "Burgerboost, 350g",
+    "maerke": "",
+    "stregkode": "5701050396109",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "18-12-2026 / 19-12-2026 / 20-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Friland Hk. Øko Okse 4-7%, 350g",
+    "maerke": "",
+    "stregkode": "5707196372366",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "17-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Friland Hk. Øko okse 8-12%, 400g",
+    "maerke": "",
+    "stregkode": "5707196372359",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "16-12-2026 / 17-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "HK. Oksekød 15-18%, 400g",
+    "maerke": "",
+    "stregkode": "5705830616487",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "17-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Hakkebøf med kantkrydderi (25% grønt), 300g",
+    "maerke": "",
+    "stregkode": "5705830616586",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "15-12-2026 / 16-12-2026 / 17-12-2026 / 19-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Herregårdsbøffer, 360g",
+    "maerke": "",
+    "stregkode": "5705830611895",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "15-12-2026 / 16-12-2026 / 17-12-2026 / 19-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Hk. Kødkvæg 8-12%, 250g",
+    "maerke": "",
+    "stregkode": "5701050407607",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "23-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Hk. bøf m/bøgerøget bacon (25% grønt), 250g",
+    "maerke": "",
+    "stregkode": "5705830615442",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "15-12-2026 / 18-12-2026 / 19-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Hk. bøf m/bøgerøget bacon (25% grønt), 250g",
+    "maerke": "",
+    "stregkode": "5705830615435",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "15-12-2026 / 16-12-2026 / 17-12-2026 / 18-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Hk. oksekød m. 35% grønt, 400g",
+    "maerke": "",
+    "stregkode": "5705830616449",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "14-12-2026 / 15-12-2026 / 16-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "Kalvesticks m. bacon/svampe (25% grønt), 280g",
+    "maerke": "",
+    "stregkode": "5705830616418",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "14-12-2026 / 16-12-2026 / 18-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "REMA 1000 Hakket oksekød 4-7%, 350g",
+    "maerke": "",
+    "stregkode": "5705830616456",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "15-12-2026 / 16-12-2026 / 17-12-2026",
+    "varenummer": ""
+   },
+   {
+    "navn": "REMA 1000 Hakket oksekød 8-12%, 400g",
+    "maerke": "",
+    "stregkode": "5705830616463",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "12-12-2026 / 14-12-2026 / 15-12-2026 / 17-12-2026",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "rema-1fb96d1b18",
+  "titel": "Trukket tilbage hos Rema 1000: Pama Grødris, 450g",
+  "dato": "2026-12-08",
+  "dato_visning": "08-12-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   },
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:01+00:00",
+  "varer": [
+   {
+    "navn": "Pama Grødris, 450g",
+    "maerke": "",
+    "stregkode": "5701018061551",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "14-03-2028",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "rema-136024f58e",
+  "titel": "Trukket tilbage hos Rema 1000: Trøffelkugler salt karamel, 210g",
+  "dato": "2026-11-27",
+  "dato_visning": "27-11-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   },
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbageklad-troeffelkugler-med-udeklareret-pistacienoed"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:01+00:00",
+  "varer": [
+   {
+    "navn": "Trøffelkugler salt karamel, 210g",
+    "maerke": "",
+    "stregkode": "5709152020175",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "Alle",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "rema-def88f1721",
+  "titel": "Trukket tilbage hos Rema 1000: Okse kebab, 400g",
+  "dato": "2026-11-26",
+  "dato_visning": "26-11-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   },
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:01+00:00",
+  "varer": [
+   {
+    "navn": "Okse kebab, 400g",
+    "maerke": "",
+    "stregkode": "5705518183096",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "07-04-2028 og 12-04-2028",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "rema-945916c682",
+  "titel": "Trukket tilbage hos Rema 1000: REMA 1000 Æbleskiver, 560g (20 stk.)",
+  "dato": "2026-11-25",
+  "dato_visning": "25-11-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   },
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-aebleskiver-og-smaakager"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:01+00:00",
+  "varer": [
+   {
+    "navn": "REMA 1000 Æbleskiver, 560g (20 stk.)",
+    "maerke": "",
+    "stregkode": "5705830612984",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "29-09-2027",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "rema-50300cba06",
+  "titel": "Trukket tilbage hos Rema 1000: Corny 0% added sugar chocolate, 120g",
+  "dato": "2026-11-23",
+  "dato_visning": "23-11-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   },
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-risiko-for-metal-i-mueslibarer"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:01+00:00",
+  "varer": [
+   {
+    "navn": "Corny 0% added sugar chocolate, 120g",
+    "maerke": "",
+    "stregkode": "4011800429218",
+    "stoerrelse": "",
+    "batch": "82691432",
+    "holdbarhed": "30-06-2026",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "rema-b3bfa1308c",
+  "titel": "Trukket tilbage hos Rema 1000: REMA 1000 Fine ærter, 600g",
+  "dato": "2026-11-18",
+  "dato_visning": "18-11-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   },
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-fund-af-biller-i-fine-aerter"
+   }
+  ],
+  "hentet": "2026-12-19T09:13:01+00:00",
+  "varer": [
+   {
+    "navn": "REMA 1000 Fine ærter, 600g",
+    "maerke": "",
+    "stregkode": "705830610904",
+    "stoerrelse": "",
+    "batch": "L26 03.09.2026 og L26 02.09.2026",
+    "holdbarhed": "02-09-2028 og 03-09-2028",
+    "varenummer": ""
+   }
+  ]
+ }
+]

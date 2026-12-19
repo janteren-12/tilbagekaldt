@@ -1,0 +1,5 @@
+# Lokale filer, der ikke skal på GitHub
+.cache/
+__pycache__/
+*.tmp
+*.pdf

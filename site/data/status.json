@@ -1,0 +1,42 @@
+{
+ "fvst": {
+  "navn": "Fødevarestyrelsen",
+  "sidst_forsoegt": "2026-12-19T09:13:59+00:00",
+  "ok": true,
+  "fejl": "",
+  "sidst_ok": "2026-12-19T09:13:59+00:00",
+  "antal": 80
+ },
+ "rema": {
+  "navn": "Rema 1000",
+  "sidst_forsoegt": "2026-12-19T09:13:01+00:00",
+  "ok": true,
+  "fejl": "",
+  "sidst_ok": "2026-12-19T09:13:01+00:00",
+  "antal": 7
+ },
+ "produkter": {
+  "navn": "Erhvervsstyrelsen (produkter.dk)",
+  "sidst_forsoegt": "2026-12-19T09:15:19+00:00",
+  "ok": true,
+  "fejl": "",
+  "sidst_ok": "2026-12-19T09:15:19+00:00",
+  "antal": 489
+ },
+ "coop": {
+  "navn": "Coop",
+  "sidst_forsoegt": "2026-12-19T09:13:25+00:00",
+  "ok": true,
+  "fejl": "",
+  "sidst_ok": "2026-12-19T09:13:25+00:00",
+  "antal": 1
+ },
+ "netto": {
+  "navn": "Netto (Salling Group)",
+  "sidst_forsoegt": "2026-12-19T09:13:37+00:00",
+  "ok": true,
+  "fejl": "",
+  "sidst_ok": "2026-12-19T09:13:37+00:00",
+  "antal": 1
+ }
+}
