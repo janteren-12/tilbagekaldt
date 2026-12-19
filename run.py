@@ -39,11 +39,30 @@ def run_source(mod, status: dict, reparse: bool) -> None:
         traceback.print_exc()
 
 
+REMOVALS = DATA / "fjernet.json"
+
+
+def load_removals() -> tuple[set, set, set]:
+    """Læs data/fjernet.json: sager og kilder, der ikke må vises (fx efter en henvendelse)."""
+    cfg = load_json(REMOVALS, {})
+    ids = {x["id"] for x in cfg.get("sager", []) if x.get("id")}
+    urls = {x["url"] for x in cfg.get("sager", []) if x.get("url")}
+    off = {x["kilde"] for x in cfg.get("kilder_slaaet_fra", []) if x.get("kilde")}
+    return ids, urls, off
+
+
 def build_site_data() -> int:
     cut = cutoff_date()
+    ids, urls, off = load_removals()
     allrec = []
     for mod in SOURCES:
+        if mod.SOURCE_ID in off:
+            continue
         allrec += [r for r in load_json(SOURCES_DIR / f"{mod.SOURCE_ID}.json", []) if (r.get("sortering") or r["dato"]) >= cut]
+    n = len(allrec)
+    allrec = [r for r in allrec if r["id"] not in ids and not any(k.get("url") in urls for k in r.get("kilder", []))]
+    if n != len(allrec):
+        print(f"Fjernet efter fjern-listen: {n - len(allrec)} sager.")
     before = len(allrec)
     allrec = merge(allrec)
     print(f"Dubletter: {before - len(allrec)} poster slået sammen med en anden kilde.")
@@ -58,7 +77,13 @@ def main(argv: list[str]) -> int:
     wanted = [a for a in argv if not a.startswith("--")]
     status = load_json(STATUS_FILE, {})
     print("Henter kilder …")
+    _, _, off = load_removals()
     for mod in SOURCES:
+        if mod.SOURCE_ID in off:
+            # Slået fra i data/fjernet.json: hent intet og vis den ikke på siden.
+            status.pop(mod.SOURCE_ID, None)
+            print(f"  {mod.SOURCE_NAME}: slået fra (se data/fjernet.json)")
+            continue
         if wanted and mod.SOURCE_ID not in wanted:
             continue
         run_source(mod, status, reparse)

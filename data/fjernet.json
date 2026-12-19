@@ -1,0 +1,5 @@
+{
+  "_forklaring": "Her kan sager og hele kilder fjernes fra siden, fx hvis en virksomhed eller kilde beder om det. Under 'sager' skrives id eller url (kildens link) samt grund og dato. Under 'kilder_slaaet_fra' skrives kildens id: fvst, rema, produkter, coop eller netto. Kør derefter: python run.py",
+  "sager": [],
+  "kilder_slaaet_fra": []
+}
