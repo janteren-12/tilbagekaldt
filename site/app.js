@@ -5,10 +5,14 @@ const KATEGORIER = ["Mad og drikke", "Legetøj og børn", "Elektronik", "Bolig o
 const AARSAGER = ["Bakterier og skimmel", "Allergener", "Fremmedlegemer", "Kemi og giftstoffer", "Brand og stød", "Kvælning og skader", "Andet", "Ikke oplyst"];
 const PAGE_SIZE = 30;
 const FIELDS = ["q", "kategori", "butik", "aarsag", "periode"];
+// Køretøjer udgør størstedelen af sagerne. De vises kun, når man vælger
+// kategorien eller søger, så mad, legetøj osv. ikke drukner.
+const SKJULT_KATEGORI = "Transport";
 
 const $ = (id) => document.getElementById(id);
 let ALL = [];
 let shown = PAGE_SIZE;
+let hiddenCount = 0;
 let lastResult = [];
 
 // ---------- hjælpere
@@ -29,6 +33,8 @@ function h(tag, attrs, ...children) {
   return el;
 }
 
+// Kun almindelige https-adresser bliver til links. Alt andet vises som tekst.
+const safeUrl = (u) => { try { return new URL(u).protocol === "https:" ? u : null; } catch { return null; } };
 const norm = (s) => (s || "").toLowerCase().normalize("NFC");
 const digits = (s) => (s || "").replace(/\D/g, "");
 const sortKey = (r) => r.sortering || r.dato || "";
@@ -135,6 +141,12 @@ function update(resetPaging = true) {
   // Et tal med mellemrum (fx "5 701234 567890") behandles som én stregkode.
   const terms = /^[\d\s]+$/.test(q) ? [q.replace(/\s/g, "")] : q.split(/\s+/).filter(Boolean);
   lastResult = ALL.filter((r) => matches(r, s, terms));
+  hiddenCount = 0;
+  if (!s.kategori && !terms.length) {
+    const before = lastResult.length;
+    lastResult = lastResult.filter((r) => r.kategori !== SKJULT_KATEGORI);
+    hiddenCount = before - lastResult.length;
+  }
   if (resetPaging) shown = PAGE_SIZE;
   render();
 }
@@ -149,7 +161,9 @@ function render() {
   $("antal").textContent = n === 0
     ? "0 tilbagekaldelser"
     : `${n} ${n === 1 ? "tilbagekaldelse" : "tilbagekaldelser"}${filtered ? ` (af ${ALL.length})` : ""}, nyeste først`;
-  $("ingen").hidden = n !== 0;
+  $("ingen").hidden = n !== 0 || hiddenCount > 0;
+  $("skjult").hidden = hiddenCount === 0;
+  $("skjult-tekst").textContent = `${hiddenCount} tilbagekaldte køretøjer (biler, motorcykler m.m.) er skjult her.`;
   $("flere").hidden = n <= shown;
   $("flere").textContent = `Vis flere (${Math.min(PAGE_SIZE, n - shown)} mere)`;
 }
@@ -207,8 +221,9 @@ function detailsContent(r) {
   if (r.solgt_i) out.push(h("h3", {}, "Solgt i"), h("p", {}, r.solgt_i));
   if (r.virksomhed) out.push(h("h3", {}, "Virksomhed"), h("p", {}, r.virksomhed));
   out.push(h("h3", {}, (r.kilder || []).length > 1 ? "Kilder" : "Kilde"));
-  out.push(h("ul", {}, (r.kilder || []).map((k) =>
-    h("li", {}, h("a", { href: k.url, target: "_blank", rel: "noopener" }, `Læs hele sagen hos ${k.navn}`), " (åbner i nyt vindue)"))));
+  out.push(h("ul", {}, (r.kilder || []).map((k) => safeUrl(k.url)
+    ? h("li", {}, h("a", { href: safeUrl(k.url), target: "_blank", rel: "noopener noreferrer" }, `Læs hele sagen hos ${k.navn}`), " (åbner i nyt vindue)")
+    : h("li", {}, k.navn))));
   if (r.hentet) out.push(h("p", { class: "hint" }, `Hentet ${formatDate(r.hentet)}.`));
   return out;
 }
@@ -237,6 +252,11 @@ $("nulstil").addEventListener("click", () => {
   for (const f of FIELDS) $(f).value = "";
   update();
   $("q").focus();
+});
+$("vis-koeretoejer").addEventListener("click", () => {
+  $("kategori").value = SKJULT_KATEGORI;
+  update();
+  $("antal").focus();
 });
 $("flere").addEventListener("click", () => {
   const first = shown;

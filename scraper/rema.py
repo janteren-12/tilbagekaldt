@@ -8,6 +8,7 @@ rækker uden link står hver for sig (vi gætter ikke på, hvad der hører samme
 import hashlib
 import html
 import re
+import urllib.parse
 
 from . import classify
 from .common import SOURCES_DIR, cutoff_date, fetch, load_json, now_iso, save_json
@@ -18,6 +19,15 @@ URL = "https://rema1000.dk/vareinformation"
 ROWS_FILE = SOURCES_DIR / "rema_rows.json"
 EXPECTED_HEADER = "dato for hvornår varen er trukket tilbage"
 
+
+
+def _safe_fvst_link(url):
+    """Kun almindelige https-links til Fødevarestyrelsens eget domæne godtages."""
+    try:
+        p = urllib.parse.urlparse(url)
+    except ValueError:
+        return False
+    return p.scheme == "https" and p.hostname in ("foedevarestyrelsen.dk", "www.foedevarestyrelsen.dk")
 
 def _cell_text(cell: str) -> str:
     s = re.sub(r"<br\s*/?>", " ", cell, flags=re.I)
@@ -48,6 +58,8 @@ def parse_rows(page: str) -> list[dict]:
             if len(raw_cells) > 5:
                 lm = re.search(r'href="([^"]*foedevarestyrelsen[^"]*)"', raw_cells[5])
                 link = html.unescape(lm.group(1)) if lm else ""
+                if not _safe_fvst_link(link):
+                    link = ""
             out.append({
                 "dato": f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}",
                 "dato_visning": c[0],

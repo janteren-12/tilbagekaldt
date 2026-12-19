@@ -60,7 +60,12 @@
     </form>
 
     <section id="resultater" aria-labelledby="antal" tabindex="-1">
-      <h1 id="antal" class="count" aria-live="polite">Henter data …</h1>
+      <h1 id="antal" class="count" aria-live="polite" tabindex="-1">Henter data …</h1>
+      <p id="skjult" class="skjult" hidden>
+        <span id="skjult-tekst"></span>
+        Søg på mærket, eller
+        <button type="button" id="vis-koeretoejer" class="btn-link">vis køretøjer</button>.
+      </p>
       <ol id="liste" class="cards"></ol>
       <p id="ingen" class="empty" hidden>
         <strong>Ingen match i vores data.</strong><br>
