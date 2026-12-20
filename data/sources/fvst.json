@@ -20,7 +20,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-kamille-the"
    }
   ],
-  "hentet": "2026-12-19T08:27:53+00:00",
+  "hentet": "2026-12-20T10:49:10+00:00",
   "varer": [
    {
     "navn": "CT Chamomile 20est NRC",
@@ -59,7 +59,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter"
    }
   ],
-  "hentet": "2026-12-19T08:27:55+00:00",
+  "hentet": "2026-12-20T10:49:12+00:00",
   "varer": [
    {
     "navn": "Burger BOOST, div. varianter, produceret af Danish Crown i Sdr. Felding fra 7.12 til 10.12",
@@ -120,7 +120,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/giftige-froe-i-andepate"
    }
   ],
-  "hentet": "2026-12-19T08:27:57+00:00",
+  "hentet": "2026-12-20T10:49:15+00:00",
   "varer": [
    {
     "navn": "Andepaté med fire slags peberkorn",
@@ -154,7 +154,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and"
    }
   ],
-  "hentet": "2026-12-19T08:27:59+00:00",
+  "hentet": "2026-12-20T10:49:17+00:00",
   "varer": [
    {
     "navn": "Pekingandelår og Pekingandebryst på frost",
@@ -214,7 +214,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-rengoerningsrester-i-rugbroed"
    }
   ],
-  "hentet": "2026-12-19T08:28:02+00:00",
+  "hentet": "2026-12-20T10:49:19+00:00",
   "varer": [
    {
     "navn": "Kohberg Smørrebrødet",
@@ -3760,53 +3760,6 @@
     "stoerrelse": "",
     "batch": "",
     "holdbarhed": "",
-    "varenummer": ""
-   }
-  ]
- },
- {
-  "id": "fvst-2346cd7d3d",
-  "titel": "Tilbagekald - For højt indhold af oxamyl i jordbær fra Coop Danmark A/S",
-  "dato": "2025-12-19",
-  "dato_visning": "19-12-2025",
-  "kategori": "Mad og drikke",
-  "annulleret": false,
-  "aarsag": "Kemi og giftstoffer",
-  "risiko": "EU har fastsat grænseværdier for pesticidrester i vegetabilske fødevarer. Der er fundet for højt indhold af pesticidet oxamyl i produktet. En sundhedsmæssig risiko kan derfor ikke udelukkes. Det afgørende er, at forbrugerne ikke har et højt indtag af pesticider igennem længere tid.",
-  "raad": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt, eller kassere det.",
-  "virksomhed": "Coop Danmark A/S",
-  "butikker": [
-   "Kvickly",
-   "SuperBrugsen",
-   "Dagli'Brugsen",
-   "Brugsen",
-   "365discount"
-  ],
-  "solgt_i": "Kvickly, SuperBrugsen, Dagli’Brugsen, Brugsen og 365discount",
-  "kilder": [
-   {
-    "navn": "Fødevarestyrelsen",
-    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/for-hoejt-indhold-af-oxamyl-i-coop-jordbaer"
-   }
-  ],
-  "hentet": "2026-12-17T20:22:54+00:00",
-  "varer": [
-   {
-    "navn": "Frosne Coop jordbær, 300 g",
-    "maerke": "",
-    "stregkode": "7340191172159",
-    "stoerrelse": "",
-    "batch": "V25286",
-    "holdbarhed": "13.04.2027",
-    "varenummer": ""
-   },
-   {
-    "navn": "Frosne Coop jordbær, 300 g",
-    "maerke": "",
-    "stregkode": "7340191172159",
-    "stoerrelse": "",
-    "batch": "C25296",
-    "holdbarhed": "23.04.2027",
     "varenummer": ""
    }
   ]
