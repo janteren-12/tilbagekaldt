@@ -2489,33 +2489,33 @@
   ]
  },
  {
-  "id": "prod-4287",
-  "titel": "VW - Model: ID.3, ID.4, ID.7. ID.BUZZ",
+  "id": "prod-4266",
+  "titel": "Tiny Farm drikkedunk med sugerør",
   "dato": "2026-10-08",
   "dato_visning": "08-10-2026",
-  "kategori": "Transport",
-  "aarsag": "Brand og stød",
-  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Ved høj ladetilstand kan der opstå overophedning i højspændingsbatteriet. Som følge heraf er der risiko for brand, hvilket kan medføre alvorlige til livstruende personskader på personer i og uden for køretøjet samt alvorlige materielle skader.",
-  "raad": "",
-  "virksomhed": "Semler Mobility Retail A/S",
+  "kategori": "Andet",
+  "aarsag": "Kvælning og skader",
+  "risiko": "Fabrikanten donebydeer har tilbagekaldt et batch af produktet, Tiny Farm drikkedunk med sugerør i farverne blå (varenr. 1056392) og powder (varenr. 1056381). Det drejer sig om batch nr. 126500824 der er solgt i perioden fra 12. marts 2025 til 15. maj 2025. Batchnummer fremgår af emballagen.",
+  "raad": "Hvis du har købt produktet, bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
+  "virksomhed": "BABYSAM A/S",
   "butikker": [],
-  "solgt_i": "",
+  "solgt_i": "126500824 der er solgt i perioden fra 12.",
   "kilder": [
    {
     "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/4287"
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/4266"
    }
   ],
-  "hentet": "2026-12-21T12:58:06+00:00",
+  "hentet": "2026-12-19T09:08:29+00:00",
   "varer": [
    {
-    "navn": "VW - Model: ID.3, ID.4, ID.7. ID.BUZZ",
+    "navn": "Tiny Farm drikkedunk med sugerør",
     "maerke": "",
     "stregkode": "",
     "stoerrelse": "",
-    "batch": "",
+    "batch": "126500824",
     "holdbarhed": "",
-    "varenummer": ""
+    "varenummer": "1056392, 1056381"
    }
   ]
  },
@@ -7058,7 +7058,7 @@
   "aarsag": "Kvælning og skader",
   "risiko": "Produktet er en rangle af træ formet som en koala. Ranglen har udragende dele, der kan udgøre en kvælningsrisiko for børn, der er for små til at kan sidde selv. Produktet har været solgt på \"euqs.shein.com\" , der har tilbagekaldt produktet.",
   "raad": "Hvis du har købt produktet bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
-  "virksomhed": "Unknown",
+  "virksomhed": "Yiwu Husi Electronic Commerce Co., Ltd.",
   "butikker": [],
   "solgt_i": "Produktet har været solgt på \"euqs.",
   "kilder": [
