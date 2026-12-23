@@ -1,5 +1,46 @@
 [
  {
+  "id": "fvst-cf26fe6ea5",
+  "titel": "Tilbagekald - Risiko for kontaminering fra mus i hvede tortillas",
+  "dato": "2026-12-22",
+  "dato_visning": "22-12-2026",
+  "kategori": "Mad og drikke",
+  "annulleret": false,
+  "aarsag": "Allergener",
+  "risiko": "Der er fundet spor efter mus i virksomheden. Produktet er derfor uegnet til konsum.",
+  "raad": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor de er købt, eller at kassere dem.",
+  "virksomhed": "Unifood import A/S",
+  "butikker": [],
+  "solgt_i": "Produktet er solgt hos: Special-butikker, bazarer og Inco i hele landet",
+  "kilder": [
+   {
+    "navn": "Fødevarestyrelsen",
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-kontaminering-fra-mus"
+   }
+  ],
+  "hentet": "2026-12-23T12:18:18+00:00",
+  "varer": [
+   {
+    "navn": "Tortilla hvede durum 25 cm.",
+    "maerke": "",
+    "stregkode": "",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
+   },
+   {
+    "navn": "mindst holdbar: 8 maj 2027",
+    "maerke": "",
+    "stregkode": "",
+    "stoerrelse": "",
+    "batch": "36251-1411",
+    "holdbarhed": "",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
   "id": "fvst-b5d279415b",
   "titel": "Tilbagekald - For højt indhold af pyrrolizidin alkaloider i kamille the",
   "dato": "2026-12-18",
@@ -20,7 +61,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-kamille-the"
    }
   ],
-  "hentet": "2026-12-22T12:41:43+00:00",
+  "hentet": "2026-12-23T12:18:21+00:00",
   "varer": [
    {
     "navn": "CT Chamomile 20est NRC",
@@ -59,7 +100,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter"
    }
   ],
-  "hentet": "2026-12-22T12:41:46+00:00",
+  "hentet": "2026-12-23T12:18:23+00:00",
   "varer": [
    {
     "navn": "Burger BOOST, div. varianter, produceret af Danish Crown i Sdr. Felding fra 7.12 til 10.12",
@@ -120,7 +161,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/giftige-froe-i-andepate"
    }
   ],
-  "hentet": "2026-12-22T12:41:48+00:00",
+  "hentet": "2026-12-23T12:18:26+00:00",
   "varer": [
    {
     "navn": "Andepaté med fire slags peberkorn",
@@ -154,7 +195,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and"
    }
   ],
-  "hentet": "2026-12-22T12:41:51+00:00",
+  "hentet": "2026-12-23T12:18:28+00:00",
   "varer": [
    {
     "navn": "Pekingandelår og Pekingandebryst på frost",
@@ -3726,40 +3767,6 @@
     "stoerrelse": "",
     "batch": "",
     "holdbarhed": "01/02-2026 (omfatter kun denne dato)",
-    "varenummer": ""
-   }
-  ]
- },
- {
-  "id": "fvst-aa9c2eb789",
-  "titel": "Tilbagekald: For højt indhold af jern i kosttilskud til voksne",
-  "dato": "2025-12-22",
-  "dato_visning": "22-12-2025",
-  "kategori": "Mad og drikke",
-  "annulleret": false,
-  "aarsag": "Kemi og giftstoffer",
-  "risiko": "Der er et for højt indhold af jern i produktet. En sundhedsmæssig risiko kan derfor ikke udelukkes for voksne uden særlige behov for jerntilskud. Det afgørende er, at forbrugerne ikke har et højt indtag af jern igennem længere tid.",
-  "raad": "Har du produktet bør du kassere det eller levere det tilbage til butikken, hvor det er købt. Gravide kan fortsat anvende produktet fra 10. graviditetsuge. Er du i tvivl om anvendelsen af jerntilskuddet skal du kontakte din egen læge.",
-  "virksomhed": "Pharmovital ApS",
-  "butikker": [
-   "Matas"
-  ],
-  "solgt_i": "Produktet er solgt på apoteket samt på matas.dk og med24.dk.",
-  "kilder": [
-   {
-    "navn": "Fødevarestyrelsen",
-    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-forhoejt-indhold-af-jern-i-kosttilskud-til-voksne"
-   }
-  ],
-  "hentet": "2026-12-17T20:22:54+00:00",
-  "varer": [
-   {
-    "navn": "AminoJern Forte (50 mg jern), 100 tabletter",
-    "maerke": "",
-    "stregkode": "5707366003229",
-    "stoerrelse": "",
-    "batch": "",
-    "holdbarhed": "",
     "varenummer": ""
    }
   ]

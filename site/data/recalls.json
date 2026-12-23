@@ -1,6 +1,47 @@
 {
- "genereret": "2026-12-22T12:42:32+00:00",
+ "genereret": "2026-12-23T12:19:17+00:00",
  "tilbagekaldelser": [
+  {
+   "id": "fvst-cf26fe6ea5",
+   "titel": "Tilbagekald - Risiko for kontaminering fra mus i hvede tortillas",
+   "dato": "2026-12-22",
+   "dato_visning": "22-12-2026",
+   "kategori": "Mad og drikke",
+   "annulleret": false,
+   "aarsag": "Allergener",
+   "risiko": "Der er fundet spor efter mus i virksomheden. Produktet er derfor uegnet til konsum.",
+   "raad": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor de er købt, eller at kassere dem.",
+   "virksomhed": "Unifood import A/S",
+   "butikker": [],
+   "solgt_i": "Produktet er solgt hos: Special-butikker, bazarer og Inco i hele landet",
+   "kilder": [
+    {
+     "navn": "Fødevarestyrelsen",
+     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-kontaminering-fra-mus"
+    }
+   ],
+   "hentet": "2026-12-23T12:18:18+00:00",
+   "varer": [
+    {
+     "navn": "Tortilla hvede durum 25 cm.",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    },
+    {
+     "navn": "mindst holdbar: 8 maj 2027",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "36251-1411",
+     "holdbarhed": "",
+     "varenummer": ""
+    }
+   ]
+  },
   {
    "id": "netto-d27a9cf4bd",
    "titel": "Sikkerhedbegrundet tilbagekaldelse af legetøjsfigurer",
@@ -23,7 +64,7 @@
      "url": "https://sallinggroup.com/tilbagekaldelser"
     }
    ],
-   "hentet": "2026-12-22T12:42:32+00:00",
+   "hentet": "2026-12-23T12:19:17+00:00",
    "varer": [
     {
      "navn": "Stretcherz Figurer",
@@ -58,7 +99,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-kamille-the"
     }
    ],
-   "hentet": "2026-12-22T12:41:43+00:00",
+   "hentet": "2026-12-23T12:18:21+00:00",
    "varer": [
     {
      "navn": "CT Chamomile 20est NRC",
@@ -101,7 +142,7 @@
      "url": "https://rema1000.dk/vareinformation"
     }
    ],
-   "hentet": "2026-12-22T12:41:46+00:00",
+   "hentet": "2026-12-23T12:18:23+00:00",
    "varer": [
     {
      "navn": "Burger BOOST, div. varianter, produceret af Danish Crown i Sdr. Felding fra 7.12 til 10.12",
@@ -283,7 +324,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/giftige-froe-i-andepate"
     }
    ],
-   "hentet": "2026-12-22T12:41:48+00:00",
+   "hentet": "2026-12-23T12:18:26+00:00",
    "varer": [
     {
      "navn": "Andepaté med fire slags peberkorn",
@@ -317,7 +358,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and"
     }
    ],
-   "hentet": "2026-12-22T12:41:51+00:00",
+   "hentet": "2026-12-23T12:18:28+00:00",
    "varer": [
     {
      "navn": "Pekingandelår og Pekingandebryst på frost",
@@ -1025,7 +1066,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab"
     }
    ],
-   "hentet": "2026-12-22T12:41:51+00:00",
+   "hentet": "2026-12-23T12:18:29+00:00",
    "varer": [
     {
      "navn": "Okse kebab, 400g",
@@ -18716,226 +18757,6 @@
      "navn": "Lezyne cykelpumpe",
      "maerke": "",
      "stregkode": "471280599153",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-3798",
-   "titel": "Evercross - Model: EK28",
-   "dato": "2025-12-22",
-   "dato_visning": "22-12-2025",
-   "kategori": "Transport",
-   "aarsag": "Brand og stød",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Det er ikke muligt at fastslå ud fra den tilgængelige dokumentation, at der er tilstrækkelige batteribeskyttelsessystemer på plads til at forhindre termisk løbsk adfærd.",
-   "raad": "",
-   "virksomhed": "Evercross",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3798"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:32+00:00",
-   "varer": [
-    {
-     "navn": "Evercross - Model: EK28",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-3662",
-   "titel": "Bottari - Model: Oki Dok",
-   "dato": "2025-12-22",
-   "dato_visning": "22-12-2025",
-   "kategori": "Transport",
-   "aarsag": "Brand og stød",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Hjelmens evne til at absorbere stød er utilstrækkelig. I tilfælde af en påvirkning kan brugere pådrage sig hovedskader.",
-   "raad": "",
-   "virksomhed": "BOTTARI S.p.a.",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3662"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:32+00:00",
-   "varer": [
-    {
-     "navn": "Bottari - Model: Oki Dok",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-3443",
-   "titel": "Porsche - Model: Cayenne, Cayenne Coupe, Panamera",
-   "dato": "2025-12-22",
-   "dato_visning": "22-12-2025",
-   "kategori": "Transport",
-   "aarsag": "Brand og stød",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Skruetilslutningerne på højtrykspumperne er forkert tilspændt. Som følge heraf kan skruetilslutningen mellem højtrykspumpen og brændstofrørene være defekt. Dette kan føre til brændstoflækage og brand.",
-   "raad": "",
-   "virksomhed": "SKANDINAVISK MOTOR CO. PREMIUM IMPORT A/S",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3443"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:32+00:00",
-   "varer": [
-    {
-     "navn": "Porsche - Model: Cayenne, Cayenne Coupe, Panamera",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-3442",
-   "titel": "Audi - Model: RS Q8",
-   "dato": "2025-12-22",
-   "dato_visning": "22-12-2025",
-   "kategori": "Transport",
-   "aarsag": "Brand og stød",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Højtrykspumpe til brændstof er muligvis ikke korrekt fastgjort til topstykket. Som følge heraf kan forbindelsen mellem pumpen og brændstofrørene muligvis ikke være ordentligt tæt.",
-   "raad": "",
-   "virksomhed": "Semler Mobility Retail A/S",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3442"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:32+00:00",
-   "varer": [
-    {
-     "navn": "Audi - Model: RS Q8",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-3441",
-   "titel": "Wegoboard - Model: Trottinette électrique",
-   "dato": "2025-12-22",
-   "dato_visning": "22-12-2025",
-   "kategori": "Transport",
-   "aarsag": "Brand og stød",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Produktet er ikke tilstrækkeligt isoleret ved opladningsstikket. Brugeren kan derfor få adgang til strømførende dele og modtage elektrisk stød. Desuden kan maskinen bevæge sig, selv når føreren af køretøjet ikke længere har kontrol.",
-   "raad": "",
-   "virksomhed": "Wegoboard",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3441"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:32+00:00",
-   "varer": [
-    {
-     "navn": "Wegoboard - Model: Trottinette électrique",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-3440",
-   "titel": "Jaguar - Model: E-PACE",
-   "dato": "2025-12-22",
-   "dato_visning": "22-12-2025",
-   "kategori": "Transport",
-   "aarsag": "Kvælning og skader",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Airbaggen til passageren på forsædet er forkert foldet og kan derfor rive i stykker, når den udløses. Dette kan forårsage skader på passagererne.",
-   "raad": "",
-   "virksomhed": "BRITISH CAR IMPORT A/S",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3440"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:32+00:00",
-   "varer": [
-    {
-     "navn": "Jaguar - Model: E-PACE",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "fvst-aa9c2eb789",
-   "titel": "Tilbagekald: For højt indhold af jern i kosttilskud til voksne",
-   "dato": "2025-12-22",
-   "dato_visning": "22-12-2025",
-   "kategori": "Mad og drikke",
-   "annulleret": false,
-   "aarsag": "Kemi og giftstoffer",
-   "risiko": "Der er et for højt indhold af jern i produktet. En sundhedsmæssig risiko kan derfor ikke udelukkes for voksne uden særlige behov for jerntilskud. Det afgørende er, at forbrugerne ikke har et højt indtag af jern igennem længere tid.",
-   "raad": "Har du produktet bør du kassere det eller levere det tilbage til butikken, hvor det er købt. Gravide kan fortsat anvende produktet fra 10. graviditetsuge. Er du i tvivl om anvendelsen af jerntilskuddet skal du kontakte din egen læge.",
-   "virksomhed": "Pharmovital ApS",
-   "butikker": [
-    "Matas"
-   ],
-   "solgt_i": "Produktet er solgt på apoteket samt på matas.dk og med24.dk.",
-   "kilder": [
-    {
-     "navn": "Fødevarestyrelsen",
-     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-forhoejt-indhold-af-jern-i-kosttilskud-til-voksne"
-    }
-   ],
-   "hentet": "2026-12-17T20:22:54+00:00",
-   "varer": [
-    {
-     "navn": "AminoJern Forte (50 mg jern), 100 tabletter",
-     "maerke": "",
-     "stregkode": "5707366003229",
      "stoerrelse": "",
      "batch": "",
      "holdbarhed": "",
