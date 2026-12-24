@@ -2303,27 +2303,27 @@
   ]
  },
  {
-  "id": "prod-4264",
-  "titel": "Ford - Ranger MS-RT",
+  "id": "prod-4263",
+  "titel": "Audi - Q2",
   "dato": "2026-10-08",
   "dato_visning": "08-10-2026",
   "kategori": "Transport",
   "aarsag": "Kvælning og skader",
-  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Monteringshøjden for tilkoblingsanordningen er forkert, og der er ingen mærkbare advarselstegn på denne fejl.",
+  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. På de berørte køretøjer kan sidepanelet på C-stolpen/søjle løsne sig delvist fra karrosseriet. I værste fald kan panelet falde af, mens køretøjet er i bevægelse, og udgøre en fare for den bagvedkørende trafik.",
   "raad": "",
-  "virksomhed": "NCG Motor Company A/S",
+  "virksomhed": "Semler Mobility Retail A/S",
   "butikker": [],
   "solgt_i": "",
   "kilder": [
    {
     "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/4264"
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/4263"
    }
   ],
-  "hentet": "2026-12-19T09:08:29+00:00",
+  "hentet": "2026-12-20T10:49:45+00:00",
   "varer": [
    {
-    "navn": "Ford - Ranger MS-RT",
+    "navn": "Audi - Q2",
     "maerke": "",
     "stregkode": "",
     "stoerrelse": "",
@@ -2361,37 +2361,6 @@
     "batch": "126500824",
     "holdbarhed": "",
     "varenummer": "1056392, 1056381"
-   }
-  ]
- },
- {
-  "id": "prod-4287",
-  "titel": "VW - Model: ID.3, ID.4, ID.7. ID.BUZZ",
-  "dato": "2026-10-08",
-  "dato_visning": "08-10-2026",
-  "kategori": "Transport",
-  "aarsag": "Brand og stød",
-  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Ved høj ladetilstand kan der opstå overophedning i højspændingsbatteriet. Som følge heraf er der risiko for brand, hvilket kan medføre alvorlige til livstruende personskader på personer i og uden for køretøjet samt alvorlige materielle skader.",
-  "raad": "",
-  "virksomhed": "Semler Mobility Retail A/S",
-  "butikker": [],
-  "solgt_i": "",
-  "kilder": [
-   {
-    "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/4287"
-   }
-  ],
-  "hentet": "2026-12-21T12:58:06+00:00",
-  "varer": [
-   {
-    "navn": "VW - Model: ID.3, ID.4, ID.7. ID.BUZZ",
-    "maerke": "",
-    "stregkode": "",
-    "stoerrelse": "",
-    "batch": "",
-    "holdbarhed": "",
-    "varenummer": ""
    }
   ]
  },
@@ -2458,27 +2427,27 @@
   ]
  },
  {
-  "id": "prod-4265",
-  "titel": "Hyundai - Nexo",
+  "id": "prod-4264",
+  "titel": "Ford - Ranger MS-RT",
   "dato": "2026-10-08",
   "dato_visning": "08-10-2026",
   "kategori": "Transport",
-  "aarsag": "Brand og stød",
-  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. En defekt termisk sikkerhedsventil i brinttanken kan medføre mindre lækager. Der er en øget risiko for brand. De omfattede køretøjer har følgende produktionsdatoer: 13.12.2017 to 28.03.2024 Samt typegodkendelsesnumre: e9*2007/46*6592*00-*07 (FE)",
+  "aarsag": "Kvælning og skader",
+  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Monteringshøjden for tilkoblingsanordningen er forkert, og der er ingen mærkbare advarselstegn på denne fejl.",
   "raad": "",
-  "virksomhed": "HYUNDAI BIL IMPORT A/S",
+  "virksomhed": "NCG Motor Company A/S",
   "butikker": [],
   "solgt_i": "",
   "kilder": [
    {
     "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/4265"
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/4264"
    }
   ],
   "hentet": "2026-12-19T09:08:29+00:00",
   "varer": [
    {
-    "navn": "Hyundai - Nexo",
+    "navn": "Ford - Ranger MS-RT",
     "maerke": "",
     "stregkode": "",
     "stoerrelse": "",
@@ -2497,7 +2466,7 @@
   "aarsag": "Kvælning og skader",
   "risiko": "Fabrikanten donebydeer har tilbagekaldt et batch af produktet, Tiny Farm drikkedunk med sugerør i farverne blå (varenr. 1056392) og powder (varenr. 1056381). Det drejer sig om batch nr. 126500824 der er solgt i perioden fra 12. marts 2025 til 15. maj 2025. Batchnummer fremgår af emballagen.",
   "raad": "Hvis du har købt produktet, bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
-  "virksomhed": "BABYSAM A/S",
+  "virksomhed": "DONE BY DEER A/S",
   "butikker": [],
   "solgt_i": "126500824 der er solgt i perioden fra 12.",
   "kilder": [
@@ -2516,6 +2485,37 @@
     "batch": "126500824",
     "holdbarhed": "",
     "varenummer": "1056392, 1056381"
+   }
+  ]
+ },
+ {
+  "id": "prod-4288",
+  "titel": "Mercedes-Benz - Model: Actros 963, Arocs 964 und eActros 983",
+  "dato": "2026-10-08",
+  "dato_visning": "08-10-2026",
+  "kategori": "Transport",
+  "aarsag": "Kvælning og skader",
+  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. På grund af olieudslippet kan det ikke med sikkerhed udelukkes, at der opstår en oliepøl, som er relevant for efterfølgende trafik. Dette kan øge risikoen for ulykker for efterfølgende trafikanter.",
+  "raad": "",
+  "virksomhed": "Hessel Trucks A/S",
+  "butikker": [],
+  "solgt_i": "",
+  "kilder": [
+   {
+    "navn": "Erhvervsstyrelsen (produkter.dk)",
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/4288"
+   }
+  ],
+  "hentet": "2026-12-24T12:27:13+00:00",
+  "varer": [
+   {
+    "navn": "Mercedes-Benz - Model: Actros 963, Arocs 964 und eActros 983",
+    "maerke": "",
+    "stregkode": "",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
    }
   ]
  },
@@ -8517,7 +8517,7 @@
   "aarsag": "Kvælning og skader",
   "risiko": "Produktet \"6pcs Mini Montessori Early Education Wooden Baby Gnawing\" er et sæt af trærangler, formet som musikinstrumenter. Nogle af ranglerne har udragende dele, der kan udgøre en kvælningsrisiko for børn, der er for små til at kan sidde selv.",
   "raad": "Hvis du har købt produktet bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
-  "virksomhed": "Yunhe Country Xinhao Toys Co., Ltd.",
+  "virksomhed": "Vermilion Bird OU",
   "butikker": [],
   "solgt_i": "",
   "kilder": [
@@ -9193,6 +9193,37 @@
   ]
  },
  {
+  "id": "prod-3846",
+  "titel": "Mazda - Model: MAZDA6e",
+  "dato": "2026-05-04",
+  "dato_visning": "04-05-2026",
+  "kategori": "Transport",
+  "aarsag": "Kvælning og skader",
+  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Når kørelyset (DRL) er tændt, er trækbilens positionslys tændt, men trailerens positionslys er ikke. Dette reducerer køretøjets synlighed for andre trafikanter og øger risikoen for ulykker.",
+  "raad": "",
+  "virksomhed": "MAZDA MOTOR DANMARK, FILIAL AF MAZDA MOTOR LOGISTICS EUROPE NV/SA, BELGIEN.",
+  "butikker": [],
+  "solgt_i": "",
+  "kilder": [
+   {
+    "navn": "Erhvervsstyrelsen (produkter.dk)",
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/3846"
+   }
+  ],
+  "hentet": "2026-12-19T09:08:31+00:00",
+  "varer": [
+   {
+    "navn": "Mazda - Model: MAZDA6e",
+    "maerke": "",
+    "stregkode": "",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
   "id": "prod-3838",
   "titel": "Flying Tiger Copenhagen - Model: 3033045",
   "dato": "2026-05-04",
@@ -9226,33 +9257,33 @@
   ]
  },
  {
-  "id": "prod-3846",
-  "titel": "Mazda - Model: MAZDA6e",
+  "id": "prod-3839",
+  "titel": "Jennie aktivitetslegetøj",
   "dato": "2026-05-04",
   "dato_visning": "04-05-2026",
-  "kategori": "Transport",
+  "kategori": "Legetøj og børn",
   "aarsag": "Kvælning og skader",
-  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Når kørelyset (DRL) er tændt, er trækbilens positionslys tændt, men trailerens positionslys er ikke. Dette reducerer køretøjets synlighed for andre trafikanter og øger risikoen for ulykker.",
-  "raad": "",
-  "virksomhed": "MAZDA MOTOR DANMARK, FILIAL AF MAZDA MOTOR LOGISTICS EUROPE NV/SA, BELGIEN.",
+  "risiko": "Fabrikanten That's Mine ApS har tilbagekaldt produktet. Jennie aktivitetslegetøj. Tilbagekaldelsen skylles at produktet kan risikere af frigive smådele som kan udgøre en kvælningsfare. Hvis du som forbruger har købt produktet, kan du kontakte butikken hvor du har købt produktet.",
+  "raad": "Hvis du som forbruger har købt produktet, kan du kontakte butikken hvor du har købt produktet.",
+  "virksomhed": "That's Mine ApS",
   "butikker": [],
   "solgt_i": "",
   "kilder": [
    {
     "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/3846"
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/3839"
    }
   ],
-  "hentet": "2026-12-19T09:08:31+00:00",
+  "hentet": "2026-12-24T12:27:13+00:00",
   "varer": [
    {
-    "navn": "Mazda - Model: MAZDA6e",
+    "navn": "Jennie aktivitetslegetøj",
     "maerke": "",
     "stregkode": "",
     "stoerrelse": "",
     "batch": "",
     "holdbarhed": "",
-    "varenummer": ""
+    "varenummer": "027002"
    }
   ]
  },
@@ -11644,37 +11675,6 @@
   ]
  },
  {
-  "id": "prod-3689",
-  "titel": "Mercedes-Benz - Model: EQA/EQB (BR 243) mit Hochvolt-Batterie Typ EB330",
-  "dato": "2026-03-12",
-  "dato_visning": "12-03-2026",
-  "kategori": "Transport",
-  "aarsag": "Brand og stød",
-  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Mercedes-Benz AG har fastslået, at der på visse EQA- og EQB-køretøjer (243-platformen) ikke kan udelukkes en risiko for brand i højvoltsbatteriet (EB330).",
-  "raad": "",
-  "virksomhed": "MERCEDES-BENZ DANMARK A/S",
-  "butikker": [],
-  "solgt_i": "",
-  "kilder": [
-   {
-    "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/3689"
-   }
-  ],
-  "hentet": "2026-12-19T09:08:31+00:00",
-  "varer": [
-   {
-    "navn": "Mercedes-Benz - Model: EQA/EQB (BR 243) mit Hochvolt-Batterie Typ EB330",
-    "maerke": "",
-    "stregkode": "",
-    "stoerrelse": "",
-    "batch": "",
-    "holdbarhed": "",
-    "varenummer": ""
-   }
-  ]
- },
- {
   "id": "prod-3693",
   "titel": "Honda Motor Europe - Model: CBR600R",
   "dato": "2026-03-12",
@@ -11768,6 +11768,68 @@
   ]
  },
  {
+  "id": "prod-3687",
+  "titel": "Skoda- model:CITIGO, FABIA, ROOMSTER, OCTAVIA, RAPID, SUPERB, YETI",
+  "dato": "2026-03-12",
+  "dato_visning": "12-03-2026",
+  "kategori": "Transport",
+  "aarsag": "Kvælning og skader",
+  "risiko": "oplyst Fabrikanten har frivilligt tilbagekaldt produktet. En fejl i oppustningssystemet til førerens airbag kan medføre ukontrolleret oppustning og udsendelse af metalfragmenter, når airbaggen aktiveres, hvilket kan forårsage skade på passagererne.",
+  "raad": "",
+  "virksomhed": "SKANDINAVISK MOTOR CO. A/S",
+  "butikker": [],
+  "solgt_i": "",
+  "kilder": [
+   {
+    "navn": "Erhvervsstyrelsen (produkter.dk)",
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/3687"
+   }
+  ],
+  "hentet": "2026-12-19T09:08:31+00:00",
+  "varer": [
+   {
+    "navn": "Skoda- model:CITIGO, FABIA, ROOMSTER, OCTAVIA, RAPID, SUPERB, YETI",
+    "maerke": "",
+    "stregkode": "",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "prod-3690",
+  "titel": "Kawasaki - Model: KLE500 SE - Recall code: Ej oplyst - Opfølgning",
+  "dato": "2026-03-12",
+  "dato_visning": "12-03-2026",
+  "kategori": "Transport",
+  "aarsag": "Kvælning og skader",
+  "risiko": "har frivilligt tilbagekaldt produktet. Bageste monteringskonstruktion for skærmen er konstrueret uhensigtsmæssigt. Vedvarende anvendelse under disse forhold kan medføre, at boltene, som fastgør skærmen, løsner sig, hvilket potentielt kan resultere i, at skærmen løsner sig og falder ned på vejbanen.",
+  "raad": "",
+  "virksomhed": "CARL ANDERSEN MOTORCYKLER A/S",
+  "butikker": [],
+  "solgt_i": "",
+  "kilder": [
+   {
+    "navn": "Erhvervsstyrelsen (produkter.dk)",
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/3690"
+   }
+  ],
+  "hentet": "2026-12-24T12:27:14+00:00",
+  "varer": [
+   {
+    "navn": "Kawasaki - Model: KLE500 SE - Recall code: Ej oplyst - Opfølgning",
+    "maerke": "",
+    "stregkode": "",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
   "id": "prod-3693",
   "titel": "Honda Motor Europe - Model: CBR600R",
   "dato": "2026-03-12",
@@ -11789,37 +11851,6 @@
   "varer": [
    {
     "navn": "Honda Motor Europe - Model: CBR600R",
-    "maerke": "",
-    "stregkode": "",
-    "stoerrelse": "",
-    "batch": "",
-    "holdbarhed": "",
-    "varenummer": ""
-   }
-  ]
- },
- {
-  "id": "prod-3694",
-  "titel": "Honda Motor Europe - Model: CB1000S/SPS - Recall code: Ej oplyst - Opfølgning",
-  "dato": "2026-03-12",
-  "dato_visning": "12-03-2026",
-  "kategori": "Transport",
-  "aarsag": "Brand og stød",
-  "risiko": "2026/246 BE Fabrikanten har frivilligt tilbagekaldt produktet. I visse tilfælde kan olieforbruget på køretøjer med defekte komponenter hurtigt forværres.",
-  "raad": "",
-  "virksomhed": "VILH. NELLEMANN HANDELSSELSKAB A/S.",
-  "butikker": [],
-  "solgt_i": "",
-  "kilder": [
-   {
-    "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/3694"
-   }
-  ],
-  "hentet": "2026-12-19T09:08:31+00:00",
-  "varer": [
-   {
-    "navn": "Honda Motor Europe - Model: CB1000S/SPS - Recall code: Ej oplyst - Opfølgning",
     "maerke": "",
     "stregkode": "",
     "stoerrelse": "",
@@ -13882,37 +13913,6 @@
   ]
  },
  {
-  "id": "prod-3532",
-  "titel": "Ducati - model: PANIGALE, STREETFIGHTER",
-  "dato": "2026-01-27",
-  "dato_visning": "27-01-2026",
-  "kategori": "Transport",
-  "aarsag": "Kvælning og skader",
-  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Forkert installation af ABS-sikringer og/eller sikringsholdere kan medføre, at en sikring springer, hvilket kan resultere i svigt af ABS-systemet og blokering af for- eller baghjulet. Risiko for ulykke og personskade.",
-  "raad": "",
-  "virksomhed": "SKANDINAVISK MOTOR CO. A/S",
-  "butikker": [],
-  "solgt_i": "",
-  "kilder": [
-   {
-    "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/3532"
-   }
-  ],
-  "hentet": "2026-12-19T09:08:32+00:00",
-  "varer": [
-   {
-    "navn": "Ducati - model: PANIGALE, STREETFIGHTER",
-    "maerke": "",
-    "stregkode": "",
-    "stoerrelse": "",
-    "batch": "",
-    "holdbarhed": "",
-    "varenummer": ""
-   }
-  ]
- },
- {
   "id": "prod-3533",
   "titel": "Ford - Model: Focus, Transit Courier",
   "dato": "2026-01-27",
@@ -13934,6 +13934,37 @@
   "varer": [
    {
     "navn": "Ford - Model: Focus, Transit Courier",
+    "maerke": "",
+    "stregkode": "",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "prod-3532",
+  "titel": "Ducati - model: PANIGALE, STREETFIGHTER",
+  "dato": "2026-01-27",
+  "dato_visning": "27-01-2026",
+  "kategori": "Transport",
+  "aarsag": "Kvælning og skader",
+  "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Forkert installation af ABS-sikringer og/eller sikringsholdere kan medføre, at en sikring springer, hvilket kan resultere i svigt af ABS-systemet og blokering af for- eller baghjulet. Risiko for ulykke og personskade.",
+  "raad": "",
+  "virksomhed": "SKANDINAVISK MOTOR CO. A/S",
+  "butikker": [],
+  "solgt_i": "",
+  "kilder": [
+   {
+    "navn": "Erhvervsstyrelsen (produkter.dk)",
+    "url": "https://produkter.dk/mangelfuldeprod/produkt/3532"
+   }
+  ],
+  "hentet": "2026-12-19T09:08:32+00:00",
+  "varer": [
+   {
+    "navn": "Ducati - model: PANIGALE, STREETFIGHTER",
     "maerke": "",
     "stregkode": "",
     "stoerrelse": "",
@@ -14262,7 +14293,7 @@
   "aarsag": "Kvælning og skader",
   "risiko": "Fabrikanten af produktet tilbagekalder enkelte udgaver af Honeywell Miller - model H500, da de er blevet samlet forkert. Du kan læse mere på: https://eu.pipglobal.com/archive/docs/PIP-Recall-Notice-20251223-Miller-H500-Series-Harnesses.pdf Fejlen bevirker, at der er fare for, at redningsselen ikke …",
   "raad": "Har du spørgsmål til tilbagekaldelsen, skal du kontakte den forhandler, hvor du har købt produktet Kunder er blevet kontaktet direkte af importøren og produkterne er allerede blevet taget tilbage.",
-  "virksomhed": "HONEYWELL FALL PROTECTION FRANCE SAS",
+  "virksomhed": "Ahlsell Danmark A/S",
   "butikker": [],
   "solgt_i": "",
   "kilder": [
@@ -14711,37 +14742,6 @@
     "navn": "Lambretta - Model: G350 Special, G350 Special Flex",
     "maerke": "",
     "stregkode": "",
-    "stoerrelse": "",
-    "batch": "",
-    "holdbarhed": "",
-    "varenummer": ""
-   }
-  ]
- },
- {
-  "id": "prod-3444",
-  "titel": "Lezyne cykelpumpe",
-  "dato": "2025-12-23",
-  "dato_visning": "23-12-2025",
-  "kategori": "Transport",
-  "aarsag": "Andet",
-  "risiko": "Fabrikanten Lezyne har frivilligt tilbagekaldt produkterne \"Pressure Over Drive (with analog gauge)\" og \"Digital Pressure Over Drive (with digital gauge)\" , models 1-FP-PRODR-V204 and 1-FP-DPRODR-V204, EAN 4712805991532 og 4712805991549.",
-  "raad": "",
-  "virksomhed": "Lezyne Europe GmbH",
-  "butikker": [],
-  "solgt_i": "",
-  "kilder": [
-   {
-    "navn": "Erhvervsstyrelsen (produkter.dk)",
-    "url": "https://produkter.dk/mangelfuldeprod/produkt/3444"
-   }
-  ],
-  "hentet": "2026-12-19T09:08:32+00:00",
-  "varer": [
-   {
-    "navn": "Lezyne cykelpumpe",
-    "maerke": "",
-    "stregkode": "471280599153",
     "stoerrelse": "",
     "batch": "",
     "holdbarhed": "",
