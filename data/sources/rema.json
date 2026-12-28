@@ -23,7 +23,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter"
    }
   ],
-  "hentet": "2026-12-27T11:47:29+00:00",
+  "hentet": "2026-12-28T14:15:31+00:00",
   "varer": [
    {
     "navn": "Burgerboost, 350g",
@@ -168,7 +168,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris"
    }
   ],
-  "hentet": "2026-12-27T11:47:29+00:00",
+  "hentet": "2026-12-28T14:15:31+00:00",
   "varer": [
    {
     "navn": "Pama Grødris, 450g",
@@ -205,7 +205,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbageklad-troeffelkugler-med-udeklareret-pistacienoed"
    }
   ],
-  "hentet": "2026-12-27T11:47:29+00:00",
+  "hentet": "2026-12-28T14:15:31+00:00",
   "varer": [
    {
     "navn": "Trøffelkugler salt karamel, 210g",
@@ -242,7 +242,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab"
    }
   ],
-  "hentet": "2026-12-27T11:47:29+00:00",
+  "hentet": "2026-12-28T14:15:31+00:00",
   "varer": [
    {
     "navn": "Okse kebab, 400g",
@@ -279,7 +279,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-aebleskiver-og-smaakager"
    }
   ],
-  "hentet": "2026-12-27T11:47:29+00:00",
+  "hentet": "2026-12-28T14:15:31+00:00",
   "varer": [
    {
     "navn": "REMA 1000 Æbleskiver, 560g (20 stk.)",
@@ -316,7 +316,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-risiko-for-metal-i-mueslibarer"
    }
   ],
-  "hentet": "2026-12-27T11:47:29+00:00",
+  "hentet": "2026-12-28T14:15:31+00:00",
   "varer": [
    {
     "navn": "Corny 0% added sugar chocolate, 120g",
@@ -353,7 +353,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-fund-af-biller-i-fine-aerter"
    }
   ],
-  "hentet": "2026-12-27T11:47:29+00:00",
+  "hentet": "2026-12-28T14:15:31+00:00",
   "varer": [
    {
     "navn": "REMA 1000 Fine ærter, 600g",
@@ -362,6 +362,39 @@
     "stoerrelse": "",
     "batch": "L26 03.09.2026 og L26 02.09.2026",
     "holdbarhed": "02-09-2028 og 03-09-2028",
+    "varenummer": ""
+   }
+  ]
+ },
+ {
+  "id": "rema-f99a6fc30a",
+  "titel": "Trukket tilbage hos Rema 1000: REMA 1000 Øko. Haricots Verts, 450 (frost)",
+  "dato": "2026-12-28",
+  "dato_visning": "28-12-2026",
+  "kategori": "Mad og drikke",
+  "aarsag": "Ikke oplyst",
+  "risiko": "",
+  "raad": "",
+  "virksomhed": "",
+  "butikker": [
+   "Rema 1000"
+  ],
+  "solgt_i": "Rema 1000",
+  "kilder": [
+   {
+    "navn": "Rema 1000",
+    "url": "https://rema1000.dk/vareinformation"
+   }
+  ],
+  "hentet": "2026-12-28T14:15:31+00:00",
+  "varer": [
+   {
+    "navn": "REMA 1000 Øko. Haricots Verts, 450 (frost)",
+    "maerke": "",
+    "stregkode": "5705830610416",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "13-09-2028 / 14-09-2028",
     "varenummer": ""
    }
   ]

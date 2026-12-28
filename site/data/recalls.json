@@ -1,6 +1,39 @@
 {
- "genereret": "2026-12-27T11:48:14+00:00",
+ "genereret": "2026-12-28T14:16:18+00:00",
  "tilbagekaldelser": [
+  {
+   "id": "rema-f99a6fc30a",
+   "titel": "Trukket tilbage hos Rema 1000: REMA 1000 Øko. Haricots Verts, 450 (frost)",
+   "dato": "2026-12-28",
+   "dato_visning": "28-12-2026",
+   "kategori": "Mad og drikke",
+   "aarsag": "Ikke oplyst",
+   "risiko": "",
+   "raad": "",
+   "virksomhed": "",
+   "butikker": [
+    "Rema 1000"
+   ],
+   "solgt_i": "Rema 1000",
+   "kilder": [
+    {
+     "navn": "Rema 1000",
+     "url": "https://rema1000.dk/vareinformation"
+    }
+   ],
+   "hentet": "2026-12-28T14:15:31+00:00",
+   "varer": [
+    {
+     "navn": "REMA 1000 Øko. Haricots Verts, 450 (frost)",
+     "maerke": "",
+     "stregkode": "5705830610416",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "13-09-2028 / 14-09-2028",
+     "varenummer": ""
+    }
+   ]
+  },
   {
    "id": "fvst-cf26fe6ea5",
    "titel": "Tilbagekald - Risiko for kontaminering fra mus i hvede tortillas",
@@ -20,7 +53,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-kontaminering-fra-mus"
     }
    ],
-   "hentet": "2026-12-27T11:47:28+00:00",
+   "hentet": "2026-12-28T14:15:30+00:00",
    "varer": [
     {
      "navn": "Tortilla hvede durum 25 cm.",
@@ -64,7 +97,7 @@
      "url": "https://sallinggroup.com/tilbagekaldelser"
     }
    ],
-   "hentet": "2026-12-27T11:48:14+00:00",
+   "hentet": "2026-12-28T14:16:18+00:00",
    "varer": [
     {
      "navn": "Stretcherz Figurer",
@@ -1066,7 +1099,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab"
     }
    ],
-   "hentet": "2026-12-27T11:47:29+00:00",
+   "hentet": "2026-12-28T14:15:31+00:00",
    "varer": [
     {
      "navn": "Okse kebab, 400g",
