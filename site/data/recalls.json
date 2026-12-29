@@ -1,37 +1,111 @@
 {
- "genereret": "2026-12-28T14:16:18+00:00",
+ "genereret": "2026-12-29T13:31:13+00:00",
  "tilbagekaldelser": [
   {
-   "id": "rema-f99a6fc30a",
-   "titel": "Trukket tilbage hos Rema 1000: REMA 1000 Øko. Haricots Verts, 450 (frost)",
-   "dato": "2026-12-28",
-   "dato_visning": "28-12-2026",
+   "id": "fvst-09df4e7d19",
+   "titel": "Tilbagekald: Udeklareret soja i Økologiske Haricots Verts",
+   "dato": "2026-12-29",
+   "dato_visning": "29-12-2026",
    "kategori": "Mad og drikke",
-   "aarsag": "Ikke oplyst",
-   "risiko": "",
-   "raad": "",
-   "virksomhed": "",
+   "annulleret": false,
+   "aarsag": "Allergener",
+   "risiko": "Produktet indeholder allergenet soja, som ikke fremgår af produktets mærkning. Forbrugere med allergi over for soja kan få en allergisk reaktion, hvis de indtager produktet.",
+   "raad": "Har du allergi over for soja, frarådes du at spise produktet. Du bør derfor enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
+   "virksomhed": "Ardo NV Denmark",
    "butikker": [
-    "Rema 1000"
+    "Netto",
+    "Rema 1000",
+    "Nemlig.com"
    ],
-   "solgt_i": "Rema 1000",
+   "solgt_i": "REMA 1000 og Netto butikker over hele landet, samt Nemlig.com",
    "kilder": [
+    {
+     "navn": "Fødevarestyrelsen",
+     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-udeklareret-soja-i-oekologiske-haricots-verts"
+    },
     {
      "navn": "Rema 1000",
      "url": "https://rema1000.dk/vareinformation"
     }
    ],
-   "hentet": "2026-12-28T14:15:31+00:00",
+   "hentet": "2026-12-29T13:30:28+00:00",
    "varer": [
     {
      "navn": "REMA 1000 Øko. Haricots Verts, 450 (frost)",
      "maerke": "",
      "stregkode": "5705830610416",
-     "stoerrelse": "",
+     "stoerrelse": "450g",
      "batch": "",
      "holdbarhed": "13-09-2028 / 14-09-2028",
      "varenummer": ""
+    },
+    {
+     "navn": "L13.09.26",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "13.09.2028",
+     "varenummer": ""
+    },
+    {
+     "navn": "L14.09.26",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "14.09.2028",
+     "varenummer": ""
+    },
+    {
+     "navn": "ØGO DYBFROSNE ØKOLOGISKE HARICOTS VERTS",
+     "maerke": "",
+     "stregkode": "5712874266349",
+     "stoerrelse": "450G",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    },
+    {
+     "navn": "L2608092026",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "08.03.2029",
+     "varenummer": ""
+    },
+    {
+     "navn": "L2609092026",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "09.03.2029",
+     "varenummer": ""
+    },
+    {
+     "navn": "FRIGODAN ØKOLOGISKE HARICOTS VERTS",
+     "maerke": "",
+     "stregkode": "5701232474526",
+     "stoerrelse": "500G",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    },
+    {
+     "navn": "L26 09.09.2026",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "09.03.2029",
+     "varenummer": ""
     }
+   ],
+   "sammenlagt_af": [
+    "fvst-09df4e7d19",
+    "rema-2ac6c42f04"
    ]
   },
   {
@@ -53,7 +127,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-kontaminering-fra-mus"
     }
    ],
-   "hentet": "2026-12-28T14:15:30+00:00",
+   "hentet": "2026-12-29T13:30:30+00:00",
    "varer": [
     {
      "navn": "Tortilla hvede durum 25 cm.",
@@ -97,7 +171,7 @@
      "url": "https://sallinggroup.com/tilbagekaldelser"
     }
    ],
-   "hentet": "2026-12-28T14:16:18+00:00",
+   "hentet": "2026-12-29T13:31:13+00:00",
    "varer": [
     {
      "navn": "Stretcherz Figurer",
@@ -1099,7 +1173,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab"
     }
    ],
-   "hentet": "2026-12-28T14:15:31+00:00",
+   "hentet": "2026-12-29T13:30:31+00:00",
    "varer": [
     {
      "navn": "Okse kebab, 400g",
