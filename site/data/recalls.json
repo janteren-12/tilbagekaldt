@@ -1,6 +1,37 @@
 {
- "genereret": "2026-12-29T13:31:13+00:00",
+ "genereret": "2026-12-30T12:50:47+00:00",
  "tilbagekaldelser": [
+  {
+   "id": "prod-4422",
+   "titel": "Peugeot - 3008 V3",
+   "dato": "2026-12-30",
+   "dato_visning": "30-12-2026",
+   "kategori": "Transport",
+   "aarsag": "Andet",
+   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. De berørte køretøjer har ekstra luftstyr i frontkofangerens gitter, selv om de ikke er nødvendige i denne køretøjskonfiguration. Luftstyrene skal lede luftstrømmen ved køretøjets front.",
+   "raad": "",
+   "virksomhed": "Wismo Automotive A/S",
+   "butikker": [],
+   "solgt_i": "",
+   "kilder": [
+    {
+     "navn": "Erhvervsstyrelsen (produkter.dk)",
+     "url": "https://produkter.dk/mangelfuldeprod/produkt/4422"
+    }
+   ],
+   "hentet": "2026-12-30T12:50:30+00:00",
+   "varer": [
+    {
+     "navn": "Peugeot - 3008 V3",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    }
+   ]
+  },
   {
    "id": "fvst-09df4e7d19",
    "titel": "Tilbagekald: Udeklareret soja i Økologiske Haricots Verts",
@@ -28,7 +59,7 @@
      "url": "https://rema1000.dk/vareinformation"
     }
    ],
-   "hentet": "2026-12-29T13:30:28+00:00",
+   "hentet": "2026-12-30T12:50:01+00:00",
    "varer": [
     {
      "navn": "REMA 1000 Øko. Haricots Verts, 450 (frost)",
@@ -171,7 +202,7 @@
      "url": "https://sallinggroup.com/tilbagekaldelser"
     }
    ],
-   "hentet": "2026-12-29T13:31:13+00:00",
+   "hentet": "2026-12-30T12:50:47+00:00",
    "varer": [
     {
      "navn": "Stretcherz Figurer",
@@ -1173,7 +1204,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab"
     }
    ],
-   "hentet": "2026-12-29T13:30:31+00:00",
+   "hentet": "2026-12-30T12:50:02+00:00",
    "varer": [
     {
      "navn": "Okse kebab, 400g",
@@ -4263,33 +4294,33 @@
    ]
   },
   {
-   "id": "prod-4266",
-   "titel": "Tiny Farm drikkedunk med sugerør",
+   "id": "prod-4287",
+   "titel": "VW - Model: ID.3, ID.4, ID.7. ID.BUZZ",
    "dato": "2026-10-08",
    "dato_visning": "08-10-2026",
-   "kategori": "Andet",
-   "aarsag": "Kvælning og skader",
-   "risiko": "Fabrikanten donebydeer har tilbagekaldt et batch af produktet, Tiny Farm drikkedunk med sugerør i farverne blå (varenr. 1056392) og powder (varenr. 1056381). Det drejer sig om batch nr. 126500824 der er solgt i perioden fra 12. marts 2025 til 15. maj 2025. Batchnummer fremgår af emballagen.",
-   "raad": "Hvis du har købt produktet, bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
-   "virksomhed": "BABYSAM A/S",
+   "kategori": "Transport",
+   "aarsag": "Brand og stød",
+   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Ved høj ladetilstand kan der opstå overophedning i højspændingsbatteriet. Som følge heraf er der risiko for brand, hvilket kan medføre alvorlige til livstruende personskader på personer i og uden for køretøjet samt alvorlige materielle skader.",
+   "raad": "",
+   "virksomhed": "Semler Mobility Retail A/S",
    "butikker": [],
-   "solgt_i": "126500824 der er solgt i perioden fra 12.",
+   "solgt_i": "",
    "kilder": [
     {
      "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/4266"
+     "url": "https://produkter.dk/mangelfuldeprod/produkt/4287"
     }
    ],
-   "hentet": "2026-12-19T09:08:29+00:00",
+   "hentet": "2026-12-30T12:50:30+00:00",
    "varer": [
     {
-     "navn": "Tiny Farm drikkedunk med sugerør",
+     "navn": "VW - Model: ID.3, ID.4, ID.7. ID.BUZZ",
      "maerke": "",
      "stregkode": "",
      "stoerrelse": "",
-     "batch": "126500824",
+     "batch": "",
      "holdbarhed": "",
-     "varenummer": "1056392, 1056381"
+     "varenummer": ""
     }
    ]
   },
@@ -4325,6 +4356,37 @@
    ]
   },
   {
+   "id": "prod-4265",
+   "titel": "Hyundai - Nexo",
+   "dato": "2026-10-08",
+   "dato_visning": "08-10-2026",
+   "kategori": "Transport",
+   "aarsag": "Brand og stød",
+   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. En defekt termisk sikkerhedsventil i brinttanken kan medføre mindre lækager. Der er en øget risiko for brand. De omfattede køretøjer har følgende produktionsdatoer: 13.12.2017 to 28.03.2024 Samt typegodkendelsesnumre: e9*2007/46*6592*00-*07 (FE)",
+   "raad": "",
+   "virksomhed": "HYUNDAI BIL IMPORT A/S",
+   "butikker": [],
+   "solgt_i": "",
+   "kilder": [
+    {
+     "navn": "Erhvervsstyrelsen (produkter.dk)",
+     "url": "https://produkter.dk/mangelfuldeprod/produkt/4265"
+    }
+   ],
+   "hentet": "2026-12-30T12:50:30+00:00",
+   "varer": [
+    {
+     "navn": "Hyundai - Nexo",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    }
+   ]
+  },
+  {
    "id": "prod-4264",
    "titel": "Ford - Ranger MS-RT",
    "dato": "2026-10-08",
@@ -4346,37 +4408,6 @@
    "varer": [
     {
      "navn": "Ford - Ranger MS-RT",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-4263",
-   "titel": "Audi - Q2",
-   "dato": "2026-10-08",
-   "dato_visning": "08-10-2026",
-   "kategori": "Transport",
-   "aarsag": "Kvælning og skader",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. På de berørte køretøjer kan sidepanelet på C-stolpen/søjle løsne sig delvist fra karrosseriet. I værste fald kan panelet falde af, mens køretøjet er i bevægelse, og udgøre en fare for den bagvedkørende trafik.",
-   "raad": "",
-   "virksomhed": "Semler Mobility Retail A/S",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/4263"
-    }
-   ],
-   "hentet": "2026-12-20T10:49:45+00:00",
-   "varer": [
-    {
-     "navn": "Audi - Q2",
      "maerke": "",
      "stregkode": "",
      "stoerrelse": "",
@@ -8157,7 +8188,7 @@
    "aarsag": "Kvælning og skader",
    "risiko": "Fabrikanten Vilac har tilbagekaldt produktet \"Træklodser med lyd - Bondegårdsdyr\" varenr. 2102. Tilbagekaldelsen omfatter specifikt klodsen med kugleramme, som kan risikere at frigive smådele som kan udgøre en kvælningsfare for børn hvis de indtages.",
    "raad": "Hvis du har købt produktet bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
-   "virksomhed": "VILAC",
+   "virksomhed": "ROOM2PLAY ApS",
    "butikker": [],
    "solgt_i": "",
    "kilder": [
@@ -9792,7 +9823,7 @@
    "aarsag": "Kvælning og skader",
    "risiko": "Produktet er en rangle af træ formet som en koala. Ranglen har udragende dele, der kan udgøre en kvælningsrisiko for børn, der er for små til at kan sidde selv. Produktet har været solgt på \"euqs.shein.com\" , der har tilbagekaldt produktet.",
    "raad": "Hvis du har købt produktet bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
-   "virksomhed": "Yiwu Husi Electronic Commerce Co., Ltd.",
+   "virksomhed": "Unknown",
    "butikker": [],
    "solgt_i": "Produktet har været solgt på \"euqs.",
    "kilder": [
@@ -11481,7 +11512,7 @@
    "aarsag": "Kvælning og skader",
    "risiko": "Produktet \"6pcs Mini Montessori Early Education Wooden Baby Gnawing\" er et sæt af trærangler, formet som musikinstrumenter. Nogle af ranglerne har udragende dele, der kan udgøre en kvælningsrisiko for børn, der er for små til at kan sidde selv.",
    "raad": "Hvis du har købt produktet bør du stoppe med at bruge det og henvende dig der hvor du har købt det.",
-   "virksomhed": "Vermilion Bird OU",
+   "virksomhed": "Yunhe Country Xinhao Toys Co., Ltd.",
    "butikker": [],
    "solgt_i": "",
    "kilder": [
@@ -15184,6 +15215,37 @@
    ]
   },
   {
+   "id": "prod-3694",
+   "titel": "Honda Motor Europe - Model: CB1000S/SPS - Recall code: Ej oplyst - Opfølgning",
+   "dato": "2026-03-12",
+   "dato_visning": "12-03-2026",
+   "kategori": "Transport",
+   "aarsag": "Brand og stød",
+   "risiko": "2026/246 BE Fabrikanten har frivilligt tilbagekaldt produktet. I visse tilfælde kan olieforbruget på køretøjer med defekte komponenter hurtigt forværres.",
+   "raad": "",
+   "virksomhed": "VILH. NELLEMANN HANDELSSELSKAB A/S.",
+   "butikker": [],
+   "solgt_i": "",
+   "kilder": [
+    {
+     "navn": "Erhvervsstyrelsen (produkter.dk)",
+     "url": "https://produkter.dk/mangelfuldeprod/produkt/3694"
+    }
+   ],
+   "hentet": "2026-12-19T09:08:31+00:00",
+   "varer": [
+    {
+     "navn": "Honda Motor Europe - Model: CB1000S/SPS - Recall code: Ej oplyst - Opfølgning",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    }
+   ]
+  },
+  {
    "id": "prod-3693",
    "titel": "Honda Motor Europe - Model: CBR600R",
    "dato": "2026-03-12",
@@ -15267,37 +15329,6 @@
    "varer": [
     {
      "navn": "Kawasaki - Model: KLE500 SE - Recall code: Ej oplyst - Opfølgning",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "prod-3687",
-   "titel": "Skoda- model:CITIGO, FABIA, ROOMSTER, OCTAVIA, RAPID, SUPERB, YETI",
-   "dato": "2026-03-12",
-   "dato_visning": "12-03-2026",
-   "kategori": "Transport",
-   "aarsag": "Kvælning og skader",
-   "risiko": "oplyst Fabrikanten har frivilligt tilbagekaldt produktet. En fejl i oppustningssystemet til førerens airbag kan medføre ukontrolleret oppustning og udsendelse af metalfragmenter, når airbaggen aktiveres, hvilket kan forårsage skade på passagererne.",
-   "raad": "",
-   "virksomhed": "SKANDINAVISK MOTOR CO. A/S",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3687"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:31+00:00",
-   "varer": [
-    {
-     "navn": "Skoda- model:CITIGO, FABIA, ROOMSTER, OCTAVIA, RAPID, SUPERB, YETI",
      "maerke": "",
      "stregkode": "",
      "stoerrelse": "",
@@ -17653,37 +17684,6 @@
    ]
   },
   {
-   "id": "prod-3533",
-   "titel": "Ford - Model: Focus, Transit Courier",
-   "dato": "2026-01-27",
-   "dato_visning": "27-01-2026",
-   "kategori": "Transport",
-   "aarsag": "Brand og stød",
-   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. En lækage i brændstofskinnen medfører, at brændstof siver ud. Dette udgør en brandfare. De omfattede køretøjer har følgende produktionsdatoer: 20/09/2025 - 24/10/2025 Samt typegodkendelsesnumre: e13*2007/46*1911*22, e13*2018/858*00649* (DEH, N3P)",
-   "raad": "",
-   "virksomhed": "NCG Motor Company A/S",
-   "butikker": [],
-   "solgt_i": "",
-   "kilder": [
-    {
-     "navn": "Erhvervsstyrelsen (produkter.dk)",
-     "url": "https://produkter.dk/mangelfuldeprod/produkt/3533"
-    }
-   ],
-   "hentet": "2026-12-19T09:08:32+00:00",
-   "varer": [
-    {
-     "navn": "Ford - Model: Focus, Transit Courier",
-     "maerke": "",
-     "stregkode": "",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
    "id": "prod-3532",
    "titel": "Ducati - model: PANIGALE, STREETFIGHTER",
    "dato": "2026-01-27",
@@ -17736,6 +17736,37 @@
    "varer": [
     {
      "navn": "Nissan - Model: Townstar",
+     "maerke": "",
+     "stregkode": "",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    }
+   ]
+  },
+  {
+   "id": "prod-3530",
+   "titel": "Bürstner - Model: CAMPEO, ELEGANCE, LIMITED, LINEO, LYSEO, TRAVEL VAN",
+   "dato": "2026-01-27",
+   "dato_visning": "27-01-2026",
+   "kategori": "Transport",
+   "aarsag": "Kvælning og skader",
+   "risiko": "Fabrikanten har frivilligt tilbagekaldt produktet. Regnskærmen på den fabriksmonterede markise kan løsne sig fra køretøjets tag og falde ned på vejen, hvilket udgør en risiko for ulykker og personskade for den bagvedkørende trafik.",
+   "raad": "",
+   "virksomhed": "Bürstner GmbH & Co. KG",
+   "butikker": [],
+   "solgt_i": "",
+   "kilder": [
+    {
+     "navn": "Erhvervsstyrelsen (produkter.dk)",
+     "url": "https://produkter.dk/mangelfuldeprod/produkt/3530"
+    }
+   ],
+   "hentet": "2026-12-19T09:08:32+00:00",
+   "varer": [
+    {
+     "navn": "Bürstner - Model: CAMPEO, ELEGANCE, LIMITED, LINEO, LYSEO, TRAVEL VAN",
      "maerke": "",
      "stregkode": "",
      "stoerrelse": "",
@@ -18195,7 +18226,7 @@
    "aarsag": "Kvælning og skader",
    "risiko": "Fabrikanten af produktet tilbagekalder enkelte udgaver af Honeywell Miller - model H500, da de er blevet samlet forkert. Du kan læse mere på: https://eu.pipglobal.com/archive/docs/PIP-Recall-Notice-20251223-Miller-H500-Series-Harnesses.pdf Fejlen bevirker, at der er fare for, at redningsselen ikke …",
    "raad": "Har du spørgsmål til tilbagekaldelsen, skal du kontakte den forhandler, hvor du har købt produktet Kunder er blevet kontaktet direkte af importøren og produkterne er allerede blevet taget tilbage.",
-   "virksomhed": "Ahlsell Danmark A/S",
+   "virksomhed": "HONEYWELL FALL PROTECTION FRANCE SAS",
    "butikker": [],
    "solgt_i": "",
    "kilder": [
