@@ -1,5 +1,50 @@
 [
  {
+  "id": "netto-c042ca7e0f",
+  "titel": "Sikkerhedbegrundet tilbagekaldelse af lavalamper",
+  "dato": "2026-12-31",
+  "dato_visning": "Solgt Begge varianter er solgt i Netto i Danmark i december 2026. De har sølvfarvet fod og top.",
+  "dato_note": "Kilden oplyser ingen dato for tilbagekaldelsen. Vi så den første gang 31-12-2026.",
+  "sortering": "2026-12-31",
+  "kategori": "Elektronik",
+  "aarsag": "Andet",
+  "risiko": "Der er risiko for, at glasset revner, og at varm væske løber ud, hvilket kan forårsage forbrændinger. På mærkaten under foden står Nohro ApS, PO nr. 109181 og modelnummeret.",
+  "raad": "Stop straks med at bruge lampen. Aflever lavalampen i Netto og få hele købsprisen tilbage uden bon. Har du givet lampen til en anden, så del straks denne meddelelse med modtageren.",
+  "virksomhed": "Nohro ApS",
+  "butikker": [
+   "Netto"
+  ],
+  "solgt_i": "Netto",
+  "kilder": [
+   {
+    "navn": "Netto (Salling Group)",
+    "url": "https://sallinggroup.com/tilbagekaldelser"
+   }
+  ],
+  "hentet": "2026-12-31T13:06:19+00:00",
+  "varer": [
+   {
+    "navn": "",
+    "maerke": "",
+    "stregkode": "5713142070743",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
+   },
+   {
+    "navn": "",
+    "maerke": "",
+    "stregkode": "5713142070750",
+    "stoerrelse": "",
+    "batch": "",
+    "holdbarhed": "",
+    "varenummer": ""
+   }
+  ],
+  "foerst_set": "2026-12-31T13:06:18+00:00"
+ },
+ {
   "id": "netto-d27a9cf4bd",
   "titel": "Sikkerhedbegrundet tilbagekaldelse af legetøjsfigurer",
   "dato": "2026-12-19",
@@ -21,7 +66,7 @@
     "url": "https://sallinggroup.com/tilbagekaldelser"
    }
   ],
-  "hentet": "2026-12-30T12:50:47+00:00",
+  "hentet": "2026-12-31T13:06:19+00:00",
   "varer": [
    {
     "navn": "Stretcherz Figurer",

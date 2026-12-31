@@ -22,7 +22,7 @@
     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-udeklareret-soja-i-oekologiske-haricots-verts"
    }
   ],
-  "hentet": "2026-12-30T12:50:01+00:00",
+  "hentet": "2026-12-31T13:05:31+00:00",
   "varer": [
    {
     "navn": "REMA1000 ØKOLOGISKE HARICOTS VERTS",
@@ -3850,40 +3850,6 @@
     "stoerrelse": "",
     "batch": "",
     "holdbarhed": "30.04.2027",
-    "varenummer": ""
-   }
-  ]
- },
- {
-  "id": "fvst-0aa55321bd",
-  "titel": "Tilbagekald - Risiko for højt indhold af mineralolier (MOAH) i Fintons belgiske vafler (Rettelse: forkert billede er fjernet)",
-  "dato": "2025-12-30",
-  "dato_visning": "30-12-2025",
-  "kategori": "Mad og drikke",
-  "annulleret": false,
-  "aarsag": "Kemi og giftstoffer",
-  "risiko": "MOAH er en gruppe kemiske stoffer, som også omtales som mineralolier. I fødevarer kan forurening med mineralolie stamme fra emballage, men det kan også stamme fra tilsætningsmidler, smøremidler fra produktionsanlægget, urenheder fra høstmaskiner eller rengøringsprodukter.",
-  "raad": "Har du produktet bør du kassere det eller levere det tilbage til butikken, hvor det er købt.",
-  "virksomhed": "Salling Group",
-  "butikker": [
-   "Netto"
-  ],
-  "solgt_i": "Netto butikker i hele landet.",
-  "kilder": [
-   {
-    "navn": "Fødevarestyrelsen",
-    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-for-hoejt-indhold-moah-i-belgiske-vafler"
-   }
-  ],
-  "hentet": "2026-12-17T20:22:54+00:00",
-  "varer": [
-   {
-    "navn": "FINTONS BELGISKE VAFLER, 275G",
-    "maerke": "",
-    "stregkode": "5712875038310",
-    "stoerrelse": "",
-    "batch": "",
-    "holdbarhed": "01/02-2026 (omfatter kun denne dato)",
     "varenummer": ""
    }
   ]

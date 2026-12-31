@@ -1,6 +1,51 @@
 {
- "genereret": "2026-12-30T12:50:47+00:00",
+ "genereret": "2026-12-31T13:06:19+00:00",
  "tilbagekaldelser": [
+  {
+   "id": "netto-c042ca7e0f",
+   "titel": "Sikkerhedbegrundet tilbagekaldelse af lavalamper",
+   "dato": "2026-12-31",
+   "dato_visning": "Solgt Begge varianter er solgt i Netto i Danmark i december 2026. De har sølvfarvet fod og top.",
+   "dato_note": "Kilden oplyser ingen dato for tilbagekaldelsen. Vi så den første gang 31-12-2026.",
+   "sortering": "2026-12-31",
+   "kategori": "Elektronik",
+   "aarsag": "Andet",
+   "risiko": "Der er risiko for, at glasset revner, og at varm væske løber ud, hvilket kan forårsage forbrændinger. På mærkaten under foden står Nohro ApS, PO nr. 109181 og modelnummeret.",
+   "raad": "Stop straks med at bruge lampen. Aflever lavalampen i Netto og få hele købsprisen tilbage uden bon. Har du givet lampen til en anden, så del straks denne meddelelse med modtageren.",
+   "virksomhed": "Nohro ApS",
+   "butikker": [
+    "Netto"
+   ],
+   "solgt_i": "Netto",
+   "kilder": [
+    {
+     "navn": "Netto (Salling Group)",
+     "url": "https://sallinggroup.com/tilbagekaldelser"
+    }
+   ],
+   "hentet": "2026-12-31T13:06:19+00:00",
+   "varer": [
+    {
+     "navn": "",
+     "maerke": "",
+     "stregkode": "5713142070743",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    },
+    {
+     "navn": "",
+     "maerke": "",
+     "stregkode": "5713142070750",
+     "stoerrelse": "",
+     "batch": "",
+     "holdbarhed": "",
+     "varenummer": ""
+    }
+   ],
+   "foerst_set": "2026-12-31T13:06:18+00:00"
+  },
   {
    "id": "prod-4422",
    "titel": "Peugeot - 3008 V3",
@@ -59,7 +104,7 @@
      "url": "https://rema1000.dk/vareinformation"
     }
    ],
-   "hentet": "2026-12-30T12:50:01+00:00",
+   "hentet": "2026-12-31T13:05:31+00:00",
    "varer": [
     {
      "navn": "REMA 1000 Øko. Haricots Verts, 450 (frost)",
@@ -202,7 +247,7 @@
      "url": "https://sallinggroup.com/tilbagekaldelser"
     }
    ],
-   "hentet": "2026-12-30T12:50:47+00:00",
+   "hentet": "2026-12-31T13:06:19+00:00",
    "varer": [
     {
      "navn": "Stretcherz Figurer",
@@ -1204,7 +1249,7 @@
      "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab"
     }
    ],
-   "hentet": "2026-12-30T12:50:02+00:00",
+   "hentet": "2026-12-31T13:05:34+00:00",
    "varer": [
     {
      "navn": "Okse kebab, 400g",
@@ -18864,40 +18909,6 @@
      "stoerrelse": "",
      "batch": "",
      "holdbarhed": "",
-     "varenummer": ""
-    }
-   ]
-  },
-  {
-   "id": "fvst-0aa55321bd",
-   "titel": "Tilbagekald - Risiko for højt indhold af mineralolier (MOAH) i Fintons belgiske vafler (Rettelse: forkert billede er fjernet)",
-   "dato": "2025-12-30",
-   "dato_visning": "30-12-2025",
-   "kategori": "Mad og drikke",
-   "annulleret": false,
-   "aarsag": "Kemi og giftstoffer",
-   "risiko": "MOAH er en gruppe kemiske stoffer, som også omtales som mineralolier. I fødevarer kan forurening med mineralolie stamme fra emballage, men det kan også stamme fra tilsætningsmidler, smøremidler fra produktionsanlægget, urenheder fra høstmaskiner eller rengøringsprodukter.",
-   "raad": "Har du produktet bør du kassere det eller levere det tilbage til butikken, hvor det er købt.",
-   "virksomhed": "Salling Group",
-   "butikker": [
-    "Netto"
-   ],
-   "solgt_i": "Netto butikker i hele landet.",
-   "kilder": [
-    {
-     "navn": "Fødevarestyrelsen",
-     "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-for-hoejt-indhold-moah-i-belgiske-vafler"
-    }
-   ],
-   "hentet": "2026-12-17T20:22:54+00:00",
-   "varer": [
-    {
-     "navn": "FINTONS BELGISKE VAFLER, 275G",
-     "maerke": "",
-     "stregkode": "5712875038310",
-     "stoerrelse": "",
-     "batch": "",
-     "holdbarhed": "01/02-2026 (omfatter kun denne dato)",
      "varenummer": ""
     }
    ]
